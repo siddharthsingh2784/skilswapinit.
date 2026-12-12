@@ -809,7 +809,7 @@ function buildAdminItem(item) {
         {name: "wants", label: "Wants", type: "text"},
         {name: "photoURL", label: "Profile pic URL", type: "url"},
         {name: "bgURL", label: "Card background URL", type: "url"},
-        {name: "status", label: "Status", type: "text"}
+       
     ];
     for (const def of defs) {
         const label = document.createElement("label"); label.className = "field";
